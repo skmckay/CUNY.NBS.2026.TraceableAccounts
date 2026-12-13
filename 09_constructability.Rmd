@@ -1,0 +1,73 @@
+# Constructability
+
+Michelle Vedder
+
+Currently, within existing literature discussing the fundamental elements required for a nature-based solutions (NBS) systems approach, a clear definition of constructability as it specifically pertains to NBS has not yet been established. The American Society of Civil Engineers (ASCE) defines constructability as “The integration of construction knowledge and experience in the planning, design, procurement, construction, operation, maintenance, and decommissioning phases of a project consistent with overall project objectives” (McPhearson et al., 2023). Given the dynamic nature of NBS, constructability considerations extend beyond initial construction to include ecological establishment, maintenance, and long-term adaptability. With this definition in mind, the following traceable account examines four key factors identified in existing literature that influence NBS constructability and long-term functionality, along with the supporting evidence, limitations, and remaining knowledge gaps.
+
+
+## Existing site conditions and available access shape both construction feasibility and long-term adaptability.
+
+Once a site has been selected for a potential NBS, design considerations must extend beyond traditional engineering requirements to account for how the system will adapt to changing environmental conditions throughout its anticipated lifespan (Godsey et al., 2026; IUCN, 2020; Webb et al., 2019). Following construction, NBS become integrated into the site's natural systems, whether through hybrid or entirely nature-based approaches. Depending on the design, natural materials and ecological components may be vulnerable to seasonal changes, erosion, and extreme weather events (Godsey et al., 2026; Webb et al., 2019; Singhvi et al., 2022). Consequently, site conditions, physical accessibility, and opportunities for future adaptation should be considered during initial project planning and design, rather than exclusively during post-construction management.
+
+The dynamic nature of NBS introduces uncertainty regarding how a site will respond to changing environmental conditions over time. Although modeling and existing engineering guidance can inform design decisions, future ecological responses and the effects of extreme weather events cannot be predicted with certainty (Webb et al., 2019; Godsey et al., 2026). Maintaining access for inspection, maintenance, and repairs is therefore an important constructability consideration, particularly where environmental disturbances may alter the intended function of the NBS. Planning for future interventions also provides opportunities to improve system resilience as site conditions evolve.
+
+**Confidence**: Existing NBS guidance consistently emphasizes the importance of site-specific conditions and long-term adaptability in project planning and implementation. 
+
+**Uncertainty**: The extent to which future environmental conditions and ecological responses can be anticipated remains uncertain, particularly when determining the type and frequency of interventions that may be required to maintain intended NBS functions.  This will make it difficult to create a consistent framework for NBS constructability.
+
+## NBS engineering specifications must combine measurable needs with controlled flexibility.
+
+Once a site has been agreed upon by relevant stakeholders, the selection of materials, evaluation of construction feasibility, and development of clear engineering specifications become crucial components of successful NBS establishment and longevity (Webb et al., 2019; Godsey et al., 2026). Unlike conventional infrastructure projects, variability is a fundamental consideration in NBS construction, requiring specifications that account for individual site conditions while maintaining appropriate engineering standards.
+
+The transition from planning and specifications development to construction presents additional challenges. Site access, specialized equipment, environmental influences on construction sequencing, placement methods, and protection of sensitive biological resources can affect whether an NBS is constructed successfully, on schedule, and within budget (Bridges et al., 2022; Godsey et al., 2026; Silliman et al., 2026; Webb et al., 2019). Because NBS projects cannot necessarily be replicated across sites without modification, engineering specifications should anticipate site-specific adjustments and establish clear requirements for accommodating construction variability (Garin et al., 2009; Pathak et al., 2026). Practitioners should therefore distinguish between construction requirements that must remain consistent and those that can accommodate site-specific adjustments without compromising performance.
+
+**Confidence**: Existing NBS guidance supports the importance of site-specific engineering requirements and flexibility during implementation.
+
+**Uncertainty**: The extent to which engineering specifications can accommodate variability while maintaining consistent construction quality and intended ecological performance remains unclear.
+
+## Material selection and availability influence NBS establishment and long-term durability.
+
+NBS frequently require materials selected to meet site-specific ecological and engineering objectives, making material availability an important consideration throughout the project lifecycle. For example, streambed restoration may require locally appropriate sand, gravel, cobbles, and boulders that can be difficult to source consistently across watershed-scale projects. Planning for future material needs, including potential stockpiling or identifying alternative suppliers, can help support maintenance and restoration following environmental disturbances. Existing NBS frameworks, engineering guidance, and case studies recognize the importance of material selection and sourcing in project implementation (IUCN, 2020; Cohen-Shacham et al., 2019; Godsey et al., 2026; Webb et al., 2019; Pathak et al., 2026; Crawford et al., 2026; Singhvi et al., 2022).
+
+In addition to availability, material selection must consider how individual materials will interact with the surrounding environment and contribute to the intended ecological and structural functions of an NBS. Natural materials may provide ecological benefits, but their suitability depends on site conditions, durability, and anticipated environmental stresses. Similarly, engineered materials may provide structural advantages but introduce additional considerations regarding environmental compatibility and long-term performance. Material selection should therefore balance ecological objectives, structural requirements, and anticipated maintenance or replacement needs (IUCN, 2020; Cohen-Shacham et al., 2019; Webb et al., 2019; Godsey et al., 2026).
+
+**Confidence**: Existing NBS guidance consistently recognizes the importance of selecting materials appropriate to site-specific conditions, although evidence regarding the long-term availability and performance of individual materials varies.
+
+**Uncertainty**: Uncertainties remain regarding the long-term availability of suitable materials and whether replacement materials will maintain the intended ecological and structural functions of an NBS.
+
+## Regulatory requirements influence how NBS are built and later modified.
+
+The regulatory processes governing NBS implementation represent a potentially significant source of uncertainty for constructability. Obtaining approvals from multiple agencies for projects intended to improve ecological conditions may involve permitting requirements similar to those applicable to projects proposing permanent environmental disturbance (Webb et al., 2019; Godsey et al., 2026). However, alternative regulatory approaches have been developed to facilitate implementation of watershed-scale NBS projects. The New York City Bluebelt system provides an example of how coordinated regulatory processes can support more streamlined project approvals (Garin et al., 2009).
+
+Regulatory constraints extend across local, state, and federal jurisdictions, and changes in applicable regulations can introduce additional uncertainty during project planning. For example, the definition of waters of the United States (WOTUS) under the Clean Water Act has undergone multiple revisions over the past decade. Following the 2023 Sackett v. EPA decision, the U.S. Environmental Protection Agency (EPA) and Department of the Army proposed further revisions in November 2025, followed by a supplemental proposal in September 2026. These evolving regulatory requirements can influence permitting applicability, project design, construction planning, and the ability to modify NBS as environmental conditions change.
+
+**Confidence**: Existing NBS guidance and implementation examples support the conclusion that regulatory requirements can influence project feasibility and construction planning.
+
+**Uncertainty**: Changes in regulatory jurisdiction and interpretation introduce uncertainty regarding future permitting requirements, particularly for projects requiring long-term maintenance or adaptive modifications.
+
+
+## References
+
+Bridges, T. S., Smith, J. M., King, J. K., Simm, J. D., Dillard, M., deVries, J., Reed, D., Piercy, C. D., van Zanten, B., Arkema, K., Swannack, T., de Looff, H., Lodder, Q., Jeuken, C., Ponte, N., Gailani, J. Z., Whitfield, P., Murphy, E., Lowe, R. J., . . . Naylor, L. A. (2022). Coastal natural and nature-based features: International guidelines for flood risk management. Frontiers in Built Environment, 8, 904483. https://doi.org/10.3389/fbuil.2022.904483 
+
+Cohen-Shacham, E., Andrade, A., Dalton, J., Dudley, N., Jones, M., Kumar, C., Maginnis, S., Maynard, S., Nelson, C. R., Renaud, F. G., Welling, R., & Walters, G. (2019). Core principles for successfully implementing and upscaling nature-based solutions. Environmental Science & Policy, 98, 20–29. 
+
+Crawford, B. A., Moore, C. T., Norton, T. M., & Maerz, J. C. (2026). Pairing ecological modeling and human dimensions in structured decision making: Road management for a declining species. Conservation Science and Practice. 
+
+Garin, J., Gumb, D. F., Jr., Cavallaro, A. D., Barbaro, N., Smith, R., Mehrotra, S., & Henn, B. (2009). Bluebelt beginnings: Green preserves blue on Staten Island. Clearwaters. 
+
+Godsey, E. S., Everett, C. L., Tritinger, A., Bryant, D., Altman, S., Sowers, A. A., Bassetti, L., Bruck, J., & Bonura, C. (2026). Engineering practice guide for oyster reefs: A natural infrastructure approach for coastal systems (ERDC TR-26-16). U.S. Army Engineer Research and Development Center. 
+
+International Union for Conservation of Nature. (2020). IUCN global standard for nature-based solutions: A user-friendly framework for the verification, design and scaling up of NbS (1st ed.). IUCN. 
+
+McPhearson, T., Kabisch, N., & Frantzeskaki, N. (Eds.). (2023). Nature-based solutions for cities. Edward Elgar Publishing. 
+
+Pathak, A., Del Angel, D. C., & Hale, C. (2026). Co-developing nature-based solutions for coastal resilience: A case study from Refugio County, Texas. Estuaries and Coasts. 
+
+Silliman, B. R., Hensel, M. J. S., Temmink, R. J. M., Paxton, A. B., Wieczynski, D. J., Gibert, J. P., Johnston, D. W., Noonan, D., Ferris, W. N., Hay, M. E., Paalman, T., Cutshaw, C., Borsuk, M., Angelini, C., Dalton, L. E., van de Koppel, J., van Belzen, J., Strong, B., Bertness, M. D., Angelini, T. E., Nordone, S. K. (2026). Ecosystem technology (ecotech): Harnessing natural processes to address global challenges. Science Advances, 12(19). 
+
+Singhvi, A., Luijendijk, A. P., & van Oudenhoven, A. P. E. (2022). The grey–green spectrum: A review of coastal protection interventions. Journal of Environmental Management, 311, 114824. 
+
+U.S. Environmental Protection Agency & U.S. Department of the Army, Corps of Engineers. (2026). Updated definition of “Waters of the United States”. 91 Fed. Reg. 57284 (September 9, 2026) (Supplemental Notice of Proposed Rulemaking). 
+
+Webb, B. M., Dix, B., Douglass, S. L., Asam, S., Cherry, C., & Buhring, B. (2019). Nature-based solutions for coastal highway resilience: An implementation guide (FHWA-HEP-19-042). Federal Highway Administration, U.S. Department of Transportation. 

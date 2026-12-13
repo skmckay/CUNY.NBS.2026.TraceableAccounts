@@ -1,4 +1,4 @@
-book_filename: "nbs_manual.Rmd"
+book_filename: "nbs_traceable_accounts.Rmd"
 
 output_dir: "docs"
 
@@ -8,6 +8,10 @@ rmd_files: [
 "02_engagement.Rmd", 
 "03_analysis_ecological.Rmd", 
 "04_analysis_engineering.Rmd", 
-"05_performance_design.Rmd", 
-"06_constructability.Rmd", 
-"07_asset_management.Rmd"]
+"05_analysis_economic.Rmd", 
+"06_analysis_cobenefits.Rmd", 
+"07_alternatives_analysis.Rmd", 
+"08_performance_design.Rmd", 
+"09_constructability.Rmd", 
+"10_adaptive_management.Rmd", 
+"11_asset_management.Rmd"]

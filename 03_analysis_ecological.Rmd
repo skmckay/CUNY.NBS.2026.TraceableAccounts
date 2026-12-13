@@ -1,37 +1,79 @@
 # Ecological Analysis
 
-Author
+Julia Amoroso
+
+As the dual crises of climate change and biodiversity loss intensify, nature-based solutions (NbS) are increasingly promoted for adaptation to and resilience in this new paradigm (Cohen-Shacham et al., 2019). NbS are a type of development that aim to protect, restore, or construct ecosystems, encompassing a variety of interventions ranging from marsh restoration to large-scale oyster reef or dune construction. Although ecological grounding is a central tenet of the practice, understanding the ecology of NbS and rigorously integrating ecological principles remains a challenge for practitioners. This traceable account promotes unification of discourses surrounding the ecology NbS by providing three key messages synthesized from the literature.
 
 
-Intro
+## There are multiple frameworks through which to prioritize and evaluate ecological outcomes of nature-based solutions.
 
+Despite the supposed centrality of “nature” to NbS, defining the bounds of the nature in question remains a challenge to the field. The ecosystem services framework is a common and economically relevant way to both justify prioritizing positive ecological outcomes and quantify the success of a NbS towards those outcomes (González-García et al., 2025). This framework breaks an ecosystem into the categories of services it directly or indirectly provides to humans and typically considers four types of services (provisioning, regulating, cultural, and supporting services, Costanza et al., 2017; Stanford et al., 2025). In contrast to ecosystem services, which consider only the dimensions of an ecosystem that humans benefit from, some practitioners are increasingly open to the intrinsic value of ecosystems: the idea that positive ecological outcomes are inherently important because they create healthier ecosystems and communities (Wolff et al., 2026).
 
-## KM1.
+Another fraught dimension surrounding the ecology of NbS has been how to evaluate outcomes. Some practitioners quantify ecological success through a comparison to reference ecosystems (Reidenbach et al., 2025). However, ecologists and evolutionary biologists have posited that NbS are interventions into inherently complex, dynamic ecological systems, ones where organisms and their interactions with one another and the environment will evolve in response to the intervention (Alberti et al., 2026). Comparing the characteristics of managed ecosystems to those of a “reference” ecosystem, therefore, may not be a reliable way to measure the success of those interventions. Unifying how to incentivize the “nature” of NbS and on what basis to evaluate ecological outcomes remains a key tension in the field.
 
-Insert.
+**Perceived confidence**: Medium. Although different approaches to defining nature and quantifying the success of a NbS may complicate downstream monitoring practices, these differences have not prevented NbS implementation thus far.
 
-**Statement of confidence**: Insert.
+**Major uncertainties/key unknowns holding back practice**: Theoretical/ideological disagreements in how to quantify nature remain a challenge to quantifying effects of NbS.
 
-**Key uncertainties**: Insert.
+## Equity-oriented nature-based solutions have the opportunity to disrupt broad-scale and method-specific patterns of ecological segregation.
 
-## KM2.
+Beyond integrating multiple approaches to quantifying and measuring nature, NbS must grapple with the sociological consequences of ecological intervention. Access to and quality of greenspaces, particularly in urban areas, has been historically segregated on lines of race and class (Anguelovski et al., 2026; Pickett & McPhearson, 2026). Recent literature highlights that although the unifying principles of NbS—specifically that of promoting positive social outcomes—are in opposition to this, implemented NbS projects have recreated similar patterns of ecological segregation (Bauer 2023; Kato-Huerta & Geneletti, 2022). The mechanisms and effects of ecological segregation through NbS, however, are unique from how historical disenfranchisement has broadly governed greenspace distribution and quality. Because NbS are often envisioned and implemented through high-capital development pathways, they can systematically displace lower-income residents from an area, thereby again limiting equity in positive ecological benefits (Anguelovski & Corbera, 2022; Bauer 2023).
 
-Insert.
+Despite introducing this new mechanism of eco-gentrification, NbS that are explicitly community- and equity-oriented have the opportunity to disrupt patterns of ecological injustice by centering the material relationships between historically disenfranchised communities and nature (Anguelovski et al., 2026). True community engagement has been practiced differentially across NbS, with some practitioners promoting only the inclusion of stakeholders when it can be ensured that they will place high values on biodiversity, while others recognizing that community voices may disagree with the proposed design (Ibrahim et al., 2025; Pathak et al., 2026). However, NbS that center community engagement and circular, community-driven economies can offer a pathway to promote distributional equity in implementation, management, and benefits (Anguelovski & Corbera, 2022).
 
-**Statement of confidence**: Insert.
+**Perceived confidence**: High. Positive social outcomes are a cited goal in most NbS frameworks, and uneven social outcomes with respect to ecological implementation are increasingly documented.
 
-**Key uncertainties**: Insert.
+**Major uncertainties/key unknowns holding back practice**: Uncertainty remains about the specifics (where and how) of practicing community engagement in the design and monitoring process of a NbS.
 
-## KM3.
+## To assess ecological and social outcomes of nature-based solutions, both long-term monitoring and predictive modelling are possible but challenging.
 
-Insert.
+To quantify these socio-ecological uncertainties associated with NbS intervention, practitioners can undertake either long-term monitoring or large-scale predictive modelling (Cook et al., 2025; Sadaf et al., 2025). Although these practices exist on opposite temporal scales—monitoring attempts to quantify the success of past interventions while modelling forecasts future effects—they share a common goal of assessing the impacts of a NbS (Bredes et al., 2024). Additionally, both modelling and monitoring share large challenges, in that effective implementation of both relies on extensive resources, time, and investment in sustaining the specific practice, efforts that are only one element of maintaining the NbS itself.
 
-**Statement of confidence**: Insert.
+Monitoring and modelling also present challenges unique to each method. Effective long-term ecological monitoring is complicated by choosing success metrics that hold both specificity to unique ecosystems and standardization to compare across ecosystems (Corwin et al., 2026). Extending this practice to quantifying social outcomes is similarly challenging, with additional complications including the potential scale mismatch between ecological and social metrics and incompatibilities between ways of knowing to quantify NbS benefits (Seigerman et al., 2023, Wolff et al., 2026). Co-created monitoring efforts offer a potential path to integrate community input into monitoring implementation and provide the benefit of deepening community investment in sustaining the monitoring practice (Wijsman et al., 2021). Additionally, performing realistic ecosystem modelling of NbS impacts on ecological or social outcomes is hard because of the overall lack of data and ways to deal with data: there are not simply enough comparable NbS interventions to train and test models. There is also a lack of standardized parameters across ecosystems/NbS practices and it is particularly difficult to incorporate uncertainty and natural system entropy into models (Bredes et al., 2024; Chambers et al., 2026). However, as both monitoring and modeling practices improve, practitioners will have more ability to iterate design, implementation, and management of NbS and promote the positive ecological and social benefits desired.
 
-**Key uncertainties**: Insert.
+**Perceived confidence**: High. Similar to KM 1, uncertainties in both monitoring and modelling frameworks have not totally prevented implementation of NbS themselves. Unlike KM 1, however, this uncertainty can prevent both of those methods from occurring thereby hindering an important assessment of the effect of a NbS.
 
+**Major uncertainties/key unknowns holding back practice**: Both monitoring and modelling depend on specific definitions of the data or parameters critical to the practice, without which it will be challenging to compare between NbS projects and scenarios.
 
 
 ## References
 
-Insert
+Alberti, M., Grimm, N. B., Palkovacs, E. P., Urban, M. C., Verrelli, B. C., Anderson, P., Carlen, E. J., Cocciardi, J. M., Cook, E. M., Fortin, M.-J., Gotanda, K. M., Hobbie, S. E., Johnson, M. T. J., Li, D., Malesis-Dahm, A. N., Miles, L. S., Munshi-South, J., Román-Palacios, C., Phifer-Rixey, M., Salazar-Valenzuela, D., Savage, A. M., Snyder, R., Winchell, K. M., Zhou, Y. (2026). Evolving nature-based solutions for urban resilience. Science, 392(6799), 701-708.
+
+Anguelovski, I., & Corbera, E. (2023). Integrating justice in Nature-Based Solutions to avoid nature-enabled dispossession. Ambio, 52(1), 45–53. https://doi.org/10.1007/s13280-022-01771-7
+
+Anguelovski, I., Connolly, J. J. T., Corbera, E., Pellow, D. N., Hoover, F.-A., Scott, J. L., Hendricks, M. D., & Schell, C. J. (2026). From past, persisting, and consolidating ecologies of segregation to ecologies of repair. Proceedings of the National Academy of Sciences, 123(38), e2422767122. https://doi.org/10.1073/pnas.2422767122
+
+Bauer, W. (2022). Reframing Urban Nature-Based Solutions Through Perspectives of Environmental Justice and Privilege. Urban Planning, 8(1). https://doi.org/10.17645/up.v8i1.6018
+
+Bredes, A., Tso, G., Gittman, R. K., Narayan, S., Tomiczek, T., Miller, J. K., & Morris, R. L. (2024). A 20-year systematic review of wave dissipation by soft and hybrid nature-based solutions (NbS). Ecological Engineering, 209, 107418. https://doi.org/10.1016/j.ecoleng.2024.107418
+
+Chambers, M. L., Santiago-Collazo, F. L., Lammers, R. W., & Bledsoe, B. P. (2026). A practitioner-friendly approach to quantifying the hydrologic benefits of city-scale distributed green stormwater infrastructure. Journal of Environmental Management, 409, 130012. https://doi.org/10.1016/j.jenvman.2026.130012
+
+Cohen-Shacham, E., Andrade, A., Dalton, J., Dudley, N., Jones, M., Kumar, C., Maginnis, S., Maynard, S., Nelson, C. R., Renaud, F. G., Welling, R., & Walters, G. (2019). Core principles for successfully implementing and upscaling Nature-based Solutions. Environmental Science & Policy, 98, 20–29. https://doi.org/10.1016/j.envsci.2019.04.014
+
+Cook, E. M., Kim, Y., Grimm, N. B., McPhearson, T., Anderson, P., Bulkeley, H., Collier, M. J., Diep, L., Morató, J., & Zhou, W. (2025). Nature-based solutions for urban sustainability. Proceedings of the National Academy of Sciences, 122(29), e2315909122. https://doi.org/10.1073/pnas.2315909122
+
+Corwin, E., Reguero, B. G., McKay, S. K., Piercy, C. D., Pontee, N. I., Tomiczek, T., Jameson, T., Narayan, S., Sridharan, V. K., & Bledsoe, B. P. (2026). Nature-Based Design Standards: Past, Present, and Future. ASCE OPEN: Multidisciplinary Journal of Civil Engineering, 4(1), 04026002. https://doi.org/10.1061/AOMJAH.AOENG-0068
+
+Costanza, R., De Groot, R., Braat, L., Kubiszewski, I., Fioramonti, L., Sutton, P., Farber, S., & Grasso, M. (2017). Twenty years of ecosystem services: How far have we come and how far do we still need to go? Ecosystem Services, 28, 1–16. https://doi.org/10.1016/j.ecoser.2017.09.008
+
+González-García, A., Palomo, I., Codemo, A., Rodeghiero, M., Dubo, T., Vallet, A., & Lavorel, S. (2025). Co-benefits of nature-based solutions exceed the costs of implementation. Cell Reports Sustainability, 2(3), 100336. https://doi.org/10.1016/j.crsus.2025.100336
+
+Ibrahim, A., Marshall, K., Carmen, E., Blackstock, K. L., & Waylen, K. A. (2025). Raising standards for stakeholder engagement in Nature-based Solutions: Navigating the why, when, who and how. Environmental Science & Policy, 163, 103971. https://doi.org/10.1016/j.envsci.2024.103971
+
+Kato-Huerta, J., & Geneletti, D. (2022). Environmental justice implications of nature-based solutions in urban areas: A systematic review of approaches, indicators, and outcomes. Environmental Science & Policy, 138, 122–133. https://doi.org/10.1016/j.envsci.2022.07.034
+
+Sadaf, A., Bruck, J., & Tahmasebi, M. (2025). Optimizing Shoreline Suitability Models Framework: Integrating Advanced uujGIS Methodologies at Aberdeen Proving Ground, Maryland. SSRN. https://doi.org/10.2139/ssrn.5125691
+
+Seigerman, C. K., McKay, S. K., Basilio, R., Biesel, S. A., Hallemeier, J., Mansur, A. V., Piercy, C., Rowan, S., Ubiali, B., Yeates, E., Nelson, D. R. (2023). Operationalizing equity for integrated water resources management. Journal of the American Water Resources Association, 59(2), 281–298. https://doi.org/10.1111/1752-1688.13086.
+
+Stanford, G. O., Ferreira, S., Landry, C. E., & Blachly, B. (2025). Economic valuation of ecosystem services and natural infrastructure: A quantitative review of the literature. Ecosystem Services, 75, 101754. https://doi.org/10.1016/j.ecoser.2025.101754
+
+Reidenbach, M.A., Li, M., Rose, K.A., Tomiczek, T., Morris, J., Palinkas, C.M., Staver, L.W., Nardin, W., Gray, M.W., Lee, S.B. & Sutton-Grier, A.E., 2025. Performance Evaluation of Natural and Nature-Based Features for Coastal Protection and Co-Benefits. Annual Review of Marine Science, 18.
+
+Pathak, A., Del Angel, D. C., & Hale, C. (2026). Co-developing Nature-based Solutions for Coastal Resilience: A Case Study from Refugio County, Texas. Estuaries and Coasts, 49(1), 31. https://doi.org/10.1007/s12237-025-01646-6
+
+Wijsman, K., Auyeung, D. S. N., Brashear, P., Branco, B. F., Graziano, K., Groffman, P. M., Cheng, H., & Corbett, D. (2021). Operationalizing resilience: Co-creating a framework to monitor hard, natural, and nature-based shoreline features in New York State. Ecology and Society, 26(3), art10. https://doi.org/10.5751/ES-12182-260310
+
+Wolff, E., Hamel, P., Lechner, A. M., Irvine, K., Frantzeskaki, N., Diep, L., Tavenisa, L., Welch, A., Cajilig, P. G., Sen, M., Pottinger-Glass, C., Mannetti, L., Tan, C., Bill-Weilandt, A., Edros Ahmad Shaikh, S. F., Shaad, K., Oke, C., Mengote-Quah, D., & Dzyuban, Y. (2026). Monitoring nature-based solutions is key for compliance, co-creation and practice improvement. Nature Sustainability, 9(9), 1297–1306. https://doi.org/10.1038/s41893-026-01885-w

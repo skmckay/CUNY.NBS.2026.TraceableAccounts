@@ -1,0 +1,167 @@
+# Performance-Based Design
+
+Author
+
+
+Intro
+
+
+## Transitioning from static "fail-safe" thresholds to dynamic, process-based "safe-to-fail" performance envelopes.
+
+Current Challenges & Observations: Conventional coastal and stormwater civil engineering relies on prescriptive design standards governed by fixed recurrence intervals (e.g., 100-year static design storms, FEMA, fixed crest wall heights). For coastal natural and nature-based features (NNBF)- such as salt marshes, dynamic dunes, and cloudburst retention plazas- hydrodynamic performance is inherently non-linear, time-varying, and driven by continuous feedback loops
+
+Implications & Assumptions: Designing purely for "fail-safe" containment assumes static boundary conditions. When extreme tail-risk events exceed these hard thresholds, catastrophic brittle failure often ensues. Conversely, adopting an adaptive "safe-to-fail" paradigm shifts design goals from total hazard exclusion to controlled, survivable flooding, progressive energy dissipation, and ecological recovery.
+
+Actions, Trade-Offs & Gaps: Coastal design workflows must pivot toward probabilistic, performance-based frameworks that evaluate dynamic wave attenuation, overtopping tolerances, and post-disturbance recovery rates across multi-hazard exposure spectra rather than single deterministic criteria.
+
+SETS Interdependencies, Lock-In & Uneven Adaptive Capacity: As scholars of Social-Ecological-Technological Systems (SETS) and safe-to-fail infrastructure under deep uncertainty note, treating reliability purely as a technical or physical property overlooks how engineered flood or shoreline interventions interact with institutional rules, path dependency, and uneven community capacity (Kim et al., 2022; Helmrich & Chester, 2022).
+
+**Supporting Evidence & References**: Traditional coastal defense structures are sized against discrete hydraulic criteria. However, coastal NNBF function through progressive hydrodynamic dampening. Ostrow and Cox (2026) established a formalized “proxied” performance-based design methodology for nature-based wave overtopping mitigation, demonstrating that the structural characteristics of vegetated shorelines (such as stem density, root anchorage, and canopy submergence ratios) control the probability of exceeding allowable overtopping volumes across non-stationary storm conditions. This shift away from rigid prescriptive sizing aligns with Corwin et al. (2026), who evaluate how engineering design standards are evolving from static empirical structural rules to performance standards that account for time-dependent accretion, living biomass drag, and seasonal variations.
+
+The conceptual imperative underpinning this shift is articulated by Peter Groffman and colleagues (e.g., Kim et al., 2017; Groffman et al., 2023; Wijsman et al., 2021). Groffman contrasts conventional "fail-safe" grey infrastructure (which risks catastrophic urban inundation when design capacities are breached) with "safe-to-fail" green-grey networks designed to absorb exceedance volumes gracefully. In urban and coastal settings, safe-to-fail infrastructure accepts transient, benign inundation across public realms to prevent catastrophic structural collapse in inhabited zones. 
+
+**Quality of Evidence**: High. The hydrodynamic mechanics of wave energy reduction by soft and hybrid vegetated structures are underpinned by extensive empirical flume testing, numerical wave modeling, and a 20-year systematic literature review (Bredes et al., 2024; Bridges et al., 2021). The socio-ecological framing of "safe-to-fail" adaptation is supported by urban flood and watershed resilience literature (Groffman et al., 2023; Kim et al., 2017).
+
+**Level of Agreement**: High; regarding the hydrodynamic reality that nature-based features provide non-linear, progressive buffering. Low; Regarding the progressional steps required to achieve said reliability and standardization.
+
+**Key Uncertainties**: 
+
+Standardization & Proxy Calibration Gaps: Transitioning dynamic, probabilistic reliability frameworks into routine engineering practice require validated proxy parameters and standardized certification protocols, which is still largely in it’s incumbency face. Current models often rely on structural proxies, such as substituting analogous tree species to parameterize mangrove drag and root anchorage in wave-overtopping simulations (Ostrow & Cox, 2026) introducing epistemic uncertainty that complicates regulatory sign-off and design replication.
+
+Upfront Cost Barriers & Spatial Equity Risks: Developing site-specific computational models and rigorous proxy validation entails higher initial design and testing costs, which can deter municipal and private stakeholders from adopting adaptive frameworks. Conversely, deploying under-calibrated "safe-to-fail" designs carries acute socio-spatial risks, as unmodeled exceedance volumes or poorly sited sacrificial flood buffers disproportionately expose lower-income waterfront neighborhoods to residual inundation. 
+Even design standards intended to be uniform and objective can interact with pre-existing disparities in housing, resources, and recovery capacity so that vulnerability is redistributed rather than reduced across coastal neighbourhoods- a dynamic underscored in coastal analyses such as work on uniform climate standards in the Rockaways (Nair, 2026). Both institutional standardization and distributional risk assessment remain outside the boundary of current hydrodynamic models and require dedicated cross-disciplinary investigation.
+
+Addressing both technical certification standards and socio-spatial equity outcomes falls beyond the scope of current modeling frameworks and should remain a critical priority for future research.
+
+
+## Engineering resilience and redundancy across overlapping time. 
+
+Current Challenges & Observations: Coastal and urban margins facing compounding hazards, such as intense cloudburst rainfall inundation colliding with coastal storm surge, across overlapping time scales. These range from daily tidal cycles and routine rainstorms to acute extreme surges and multi-year ecological phenomena. Relying on a single defense strategy leaves systems exposed. Pure green features often lack the mechanical strength to withstand severe hydrodynamic impacts in urban areas, whereas pure grey barriers lack self-repairing capacity, sever ecological connectivity, and offer no multi-functional co-benefits.
+
+Implications & Assumptions: Integrating grey and green infrastructure builds systemic resilience (the capacity to absorb disturbance and recover) and redundancy (layered, overlapping defensive mechanisms) across three distinct temporal horizons:
+
+- Routine and Seasonal Cycles (Daily to Annual): Green components carry the everyday functionality through microclimate moderation, routine stormwater filtration, and incremental sediment accretion, reducing chronic wear on grey assets.  
+- Acute Extreme Events (Hours to Days): Functional redundancy becomes imperative when storm intensity exceeds what soft vegetation alone can dampen. In these windows, hard structural backbones provide peak energy dissipation.  
+- Multi-Year Establishment and Post-Storm Recovery (Years to Decades): Unlike static concrete or stone structures that degrade progressively after impact, living components self-repair, re-vegetate, and accrete vertically over time, provided they are supported by adaptive monitoring and stewardship. They may also regress if stewardship is not provided.
+
+Actions, Trade-Offs & Gaps: Planners and engineers must design interdependent, multi-tiered grey-green networks in which public amenities double as emergency relief valves during extreme events. Investment and design workflows should account for lifecycle trade-offs between grey structural sizing and ecological space, while embedding educational and social access to sustain long-term civic stewardship and post-storm recovery.
+
+**Supporting Evidence & References**: Large-scale empirical studies demonstrate that hybrid engineering-natural defenses consistently outperform standalone green or grey interventions across climate adaptation, wave dissipation, and erosion resistance under high-energy regimes (Huynh et al., 2024; Mason et al., 2024; Bredes et al., 2024). By pairing structural stability with ecological adaptability, hybrid configurations distribute hazard mitigation across both the threat of sudden high intensity events, and attritional tidal wear down.
+
+Internationally, this multi-tiered logic is demonstrated in Ramboll's cloudburst management work in Copenhagen, particularly the hydraulic integration between Carlsberg City and Enghaveparken. Runoff from the dense roofs of Carlsberg City is decoupled from the sanitary sewer system and routed toward Enghaveparken. 
+
+During dry periods, the park operates as a historic recreational and sporting space; during moderate rains, a 2000 m3 underground reservoir captures filtered stormwater for street cleaning and tree irrigation; and during extreme cloudbursts, perimeter dikes and automatic gates convert the entire park into a temporary retention basin. Rather than relying on oversized underground pipes alone, the park provides layered redundancy that shields surrounding neighborhoods from sewer backup and flash flooding.
+
+A coastal example with emphasis on the stewardship handle in New York State is the Sunset Cove Park restoration in Broad Channel, Jamaica Bay. Rebuilt on the site of a contaminated, abandoned marina, Sunset Cove layers an outer clean-sand intertidal low and high salt marsh buffer, a wave-attenuating rock sill and berm, and an elevated upland maritime forest perimeter.
+
+Across overlapping time scales, the outer marsh and forest absorb routine boat wake and filter nitrogen; the rock sill provides immediate structural wave reduction during acute coastal surges; and the integrated boardwalk, wetland viewing platform, and outdoor classroom anchor ongoing civic stewardship. As highlighted by the NYC Biodiversity Task Force vision and co-production research (Cook et al., 2025; Wijsman et al., 2021), the multi-year resilience of urban nature-based infrastructure depends not only on hydraulic cross-sections, but on community familiarity, local monitoring, and sustained maintenance between storms.
+
+**Quality of Evidence**: Moderate-High. Global evidence confirm the combined hazard-reduction and co-benefit advantages of hybrid coastal and urban systems (Huynh et al., 2024; Mason et al., 2024).
+Locally, Copenhagen's cloudburst network is supported by post-2011 storm monitoring and detailed hydraulic modeling (Annis et al., 2026; Chambers et al., 2026), while Sunset Cove is documented through USACE and NYC Parks ecological and hydrodynamic field monitoring. Because neither Enghaveparken nor Sunset Cove has yet experienced a full design-limit compound extreme event since construction, performance at maximum capacity remains validated primarily through engineering modeling rather than full-scale field observation.
+
+**Level of Agreement**: High regarding the broader finding that hybrid grey-green systems provide greater multi-timescale hazard reduction, functional redundancy, and ecosystem co-benefits than isolated grey or green measure. Moderate regarding optimal grey-to-green sizing ratios in space-constrained urban shorelines and how hard structural backbones affect long-term ecological self-organization.
+
+**Key Uncertainties**: 	
+
+Design and Lifecycle Trade-Offs of Over-Engineering: Sizing rock sills, or retention vaults for ultra-rare ‘super-floods’ events increases upfront capital cost and embodied carbon for structural capacity that remains idle across most of a project's lifespan. 
+
+Biological Establishment Windows: Newly planted salt marsh grasses and upland vegetation remain vulnerable to uprooting or burial if a severe storm strikes before root systems anchor fully into the soil, creating a multi-year lag between construction and target biological performance.
+
+
+## Risk-based design and multi-criteria accounting: Weighing physical risk, recovery, and ecological trade-offs.
+
+The "What?" (Current Challenges & Observations): Completing the trio of reliability (KM1) and resilience (KM2) requires risk-based design that compares competing alternatives across both physical hazard risk and ecological trade-offs. 
+
+Traditional risk analysis focuses on identifying vulnerabilities of individual components and hardening them mechanistically against foreseeable events, yet in complex interconnected systems that approach can become cost-and time-prohibitive while struggling with deep uncertainty and unpredictable extremes. At the same time, coastal and shoreline designs are often judged along a single axis rather than weighing hydraulic performance against ecological integrity. 
+
+The "So What?" (Implications & Assumptions): Risk and resilience play distinct, complementary roles in design selection. Risk analysis characterizes threats, vulnerabilities, and consequences to estimate the initial drop in critical functionality, whereas resilience governs how a system absorbs stress, recovers, and adapts over time. A design alternative with higher initial perturbation can still outperform a lower-risk alternative over time if its recovery and adaptation are stronger. 
+
+In coastal and nature-based design, ecological degradation also carries functional risk of failure, so structured proxy metrics are needed to make trade-offs between physical performance and ecological gain through co-benefits. 
+
+The "Now What?" (Actions, Trade-Offs & Gaps): Project teams should pair quantitative physical models with structured ecological accounting frameworks, such as Ramboll's Americas Biodiversity Metric 2.0 (ABM 2.0), to compare design alternatives across physical risk reduction, establishment lag, and net ecological additionality. Practitioners also need clearer decision rules for weighing non-linear recovery curves and cross-system dependencies that neither single-component risk models nor simplified habitat proxies capture on their own. This should also be done without spiking first-costs, which would deter future replicability.  
+
+**Supporting Evidence & References**: Linkov et al. (2014) argue that resilience management should complement rather than replace risk management in complex systems under climate change. While risk analysis helps prepare for, and prevent foreseeable consequences by examining vulnerabilities, resilience focuses on critical system functionality across planning, absorption, recovery, and adaptation over time. In coastal design, physics-based approaches such as Ostrow and Cox (2026) evaluate hydraulic behavior and wave overtopping dynamics, whereas ecological accounting tools translate habitat characteristics into structured units. 
+
+Ramboll's ABM 2.0 provides an explicit mathematical structure for Biodiversity Units (BU) that incorporates risk and time lag into project comparisons. Baseline habitat value is expressed as:
+
+"Baseline BU"="Area"×"Condition"×"Conservation Priority"×"Strategic Significance" 
+
+For post-intervention alternatives, ABM 2.0 applies risk multipliers, including implementation difficulty, temporal lag (modeled through a 3.5% discount rate), and spatial risk, alongside rules that restrict trading away high-priority or irreplaceable habitats.
+
+Contrasting physical modeling with ABM 2.0 shows that even imperfect proxies can support performance-based comparisons: physical models capture hydraulic mechanics, while structured ecological unit accounting forces teams to account for delayed maturation and habitat loss rather than claiming unverified green benefits. 
+
+**Quality of Evidence**: Medium-High. ABM 2.0 is structured around explicit multipliers and discounting rules, though empirical links between proxy scores and long-term coastal performance remain an active area of research. 
+
+**Level of Agreement**: High on the need to account for ecological establishment and additionality alongside physical performance rather than relying solely on single-axis evaluations. Moderate to low on how closely simplified ecological proxies and fixed discounting capture complex ecological dynamics and species-level requirements. 
+
+**Key Uncertainties**:  
+
+Discounting vs. Non-Linear Recovery: Applying a fixed discount rate to model time-to-maturity may not match non-linear ecological recovery, threshold effects, or post-disturbance adaptation over time. 
+
+Incommensurable Metrics and Cross-System Links: Comparing physical hazard metrics against biodiversity proxy units requires value judgments about trade-offs, and single-site or proxy-based evaluations can miss cascading effects across interconnected physical, ecological, and social networks. 
+
+## References
+
+Abera, L. E., Surbeck, C. Q., & McKay, S. K. (2024). Lifecycle cost and benefit analysis for parcel-scale implementation of green stormwater infrastructure. Green Technologies and Sustainability, Article 100139. https://doi.org/10.1016/j.grets.2024.100139
+
+Bredes, A., Miller, J., & Janssen, M. (2024). Understanding wave energy transformation through constructed oyster reefs. Coastal Engineering Proceedings, 31.
+
+Bridges, T. S., King, J. K., Simm, J. D., Beck, M. W., Collins, G., Lodder, Q., & Mohan, R. K. (Eds.). (2021). International guidelines on natural and nature-based features for flood risk management. U.S. Army Engineer Research and Development Center.
+
+Government of the Hong Kong Special Administrative Region. (2026). Hong Kong nature-based solutions design guidelines. Civil Engineering and Development Department; Agriculture, Fisheries, and Conservation Department.
+
+Hall, D. M., & van Rees, C. B. (2026). Implementing nature-based solutions requires distinguishing place from space. Ambio, 1–18.
+
+Heard, S. G. (2026, January 13). How to lead a journal club you won’t be embarrassed by later. Scientist Sees Squirrel. 
+
+Helmrich, A. M., & Chester, M. V. (2020). Reconciling complexity and deep uncertainty in infrastructure design for climate adaptation. Sustainable and Resilient Infrastructure, 7(2), 83–99. 
+
+Helmrich, A. M., Chester, M. V., Hayes, S., Markolf, S. A., Desha, C., & Grimm, N. B. (2021). Using biomimicry to support resilient infrastructure design. Earth’s Future, 9(12), e2021EF002153.
+
+Ibrahim, A., Marshall, K., Carmen, E., Blackstock, K. L., & Waylen, K. A. (2025). Raising standards for stakeholder engagement in nature-based solutions: Navigating the why, when, who and how. Environmental Science & Policy, 163, Article 103971.
+
+Linkov, I., Bridges, T., Creutzig, F., Decker, J., Fox-Lent, C., Kröger, W., Lambert, J. H., Levermann, A., Montreuil, B., Nathwani, J., Nyer, R., Renn, O., Scharte, B., Scheffler, A., Schreurs, P., & Thiel-Clemen, T. (2014). Changing the resilience paradigm. Nature Climate Change, 4(6), 407–409.
+
+McKay, S. K., Wenger, S. J., van Rees, C. B., Bledsoe, B. P., & Bridges, T. S. (2023). Jointly advancing infrastructure and biodiversity conservation. Nature Reviews Earth & Environment, 1–3.
+
+McPhearson, T., & Diep, L. (2025). NATURA global roadmap for urban nature-based solutions.
+
+McPhearson, T., Kabisch, N., & Frantzeskaki, N. (2023). Nature-based solutions for cities. Edward Elgar Publishing.
+
+Nair, A. M. (2026). Color-blind resilience: How uniform climate standards reproduce environmental inequality in the Rockaways. CUNY Academic Works. https://academicworks.cuny.edu/gc_pubs/1154/ 
+
+Natural Assets Initiative. (2024). Natural is infrastructure: How to include natural assets in asset management plans. A guidebook for local governments. 
+
+Nesshöver, C., Assmuth, T., Irvine, K. N., Rusch, G. M., Waylen, K. A., Delbaere, B., Haase, D., Jones-Walters, L., Keune, H., Kovacs, E., & Krauze, K. (2017). The science, policy and practice of nature-based solutions: An interdisciplinary perspective. Science of the Total Environment, 579, 1215–1227. 
+
+Ostrow, K. S., & Cox, D. T. (2026). Performance-based design methodology for nature-based solutions: Using mangroves to mitigate wave overtopping. ASCE OPEN: Multidisciplinary Journal of Civil Engineering, 4(1), Article 04026006.
+
+Pathak, A., Del Angel, D. C., & Hale, C. (2026). Co-developing nature-based solutions for coastal resilience: A case study from Refugio County, Texas. Estuaries and Coasts, 49, Article 31.
+
+Pineda-Pinto, M., Kennedy, C., Nulty, F., & Collier, M. (2024). Leverage points for improving urban biodiversity conservation in the Anthropocene: A novel ecosystem lens for social-ecological transformation. Environmental Science & Policy, 162, Article 103926.
+
+Reidenbach, M. A., Li, M., Rose, K. A., Tomiczek, T., Morris, J., Palinkas, C. M., Staver, L. W., Nardin, W., Gray, M. W., Lee, S. B., & Sutton-Grier, A. E. (2025). Performance evaluation of natural and nature-based features for coastal protection and co-benefits. Annual Review of Marine Science, 18.
+
+Sadaf, A., & Bruck, J. (2026). Optimizing shoreline suitability models framework: Integrating advanced GIS methodologies at Aberdeen Proving Ground, Maryland. Frontiers in Environmental Science, 14, Article 1812979.
+
+Silliman, B. R., Hensel, M. J., Temmink, R. J., Paxton, A. B., Wieczynski, D. J., Gibert, J. P., Johnston, D. W., Noonan, D., Ferris, W. N., Hay, M. E., & Paalman, T. (2026). Ecosystem technology (ecotech): Harnessing natural processes to address global challenges. Science Advances, 12(19), Article eaec5411.
+
+Singhvi, A., Luijendijk, A. P., & van Oudenhoven, A. P. (2022). The grey–green spectrum: A review of coastal protection interventions. Journal of Environmental Management, 311, Article 114824.
+
+Spurgeon, S. L., Shawler, J. L., Smith, K. J., Marrero, L. I. B., & Jackson, S. S. (2026). Coastal nature-based solutions and remote sensing data: Selecting performance metrics and evaluating data availability. Shore & Beach, 94(1), 28.
+
+Stanford, G. O., Ferreira, S., Landry, C. E., & Blachly, B. (2025). Economic valuation of ecosystem services and natural infrastructure: A quantitative review of the literature. Ecosystem Services, 75, Article 101754. 
+
+Suedel, B. C., Calabria, J., Bilskie, M. V., Byers, J. E., Broich, K., McKay, S. K., Tritinger, A. S., Woodson, C. B., & Dolatowski, E. (2022). Engineering coastal structures to centrally embrace biodiversity. Journal of Environmental Management, 323, Article 116138. 
+
+van Rees, C. B., Naslund, L., Hernandez-Abrams, D. D., McKay, S. K., Woodson, C. B., Rosemond, A., McFall, B., Altman, S., & Wenger, S. J. (2022). A strategic monitoring approach for learning to improve natural infrastructure. Science of the Total Environment, 832, Article 155078. 
+
+van Rees, C., Vanburen, C., Altieri, A., Bilskie, M., Byers, J., Calabria, J., Chambers, M., Coleman, D., Chambers, M. L., Foster, K., & Nelson, A. H. (n.d.). Leveraging ecological theory to maximize biodiversity of nature-based solutions at landscape scales.
+
+Webb, B., Dix, B., Douglass, S., Asam, S., Cherry, C., & Buhring, B. (2019). Nature-based solutions for coastal highway resilience: An implementation guide (Report No. FHWA-HEP-19-042). Federal Highway Administration.
+
+Webber, M. K., Mei, L., & Samaras, C. (2025). Bridging the gap: Riverine nature-based solutions for climate resilient transportation infrastructure in the United States. npj Urban Sustainability, 5(1), Article 28.
+
+Wijsman, K., Auyeung, D. S., Brashear, P., Branco, B., Graziano, K., Groffman, P., Cheng, H., & Corbett, D. (2021). Operationalizing resilience: Co-creating a framework to monitor hard, natural, and nature-based shoreline features in New York State. Ecology and Society, 26(3).
+
+Wolff, E., Hamel, P., Lechner, A. M., Irvine, K., Frantzeskaki, N., Diep, L., Tavenisa, L., Welch, A., Cajilig, P. G., Sen, M., & Pottinger-Glass, C. (2026). Monitoring nature-based solutions is key for compliance, co-creation and practice improvement. Nature Sustainability, 1–10.
