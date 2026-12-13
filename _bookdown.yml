@@ -1,0 +1,13 @@
+book_filename: "nbs_manual.Rmd"
+
+output_dir: "docs"
+
+rmd_files: [
+"index.Rmd",
+"01_foundations.Rmd", 
+"02_engagement.Rmd", 
+"03_analysis_ecological.Rmd", 
+"04_analysis_engineering.Rmd", 
+"05_performance_design.Rmd", 
+"06_constructability.Rmd", 
+"07_asset_management.Rmd"]
