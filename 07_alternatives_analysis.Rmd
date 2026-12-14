@@ -2,24 +2,35 @@
 
 Kyle McKay and Brett Branco
 
-## KM1.
+## A rigorous counterfactual provides an important point of comparison for assessing the monetary and non-monetary benefits of NBS relative to a baseline.
 
-**Statement of confidence**: TBD.
+**Statement of confidence**: High
 
-**Key uncertainties**: TBD.
+**Key uncertainties**: How to specify consistent counter factual across projects and planning contexts.
 
-## KM2.
 
-**Statement of confidence**: TBD.
+## Diverse alternatives provide a range of costs and benefits help bracket the realm of possible outcomes and guide early stages of project planning.
 
-**Key uncertainties**: TBD.
+**Statement of confidence**: High
 
-## KM3.
+**Key uncertainties**: Potential for rapid, qualitative comparison that maintain analytical rigor without "screening out" viable actions.
 
-**Statement of confidence**: TBD.
 
-**Key uncertainties**: TBD.
+## The mixture of monetary and non-monetary metrics often makes cost-effectiveness analysis a powerful tool in analysis of NBS.
+
+**Statement of confidence**: Low
+
+**Key uncertainties**: Variable types of monetary and non-monetary costs and benefits.
+
 
 ## References
 
-Insert
+Fischenich J.C., McKay S.K., Miller S.J., Price D., Pruitt B.A., Skaggs L.L., Suedel B.C., and Tazik D. 2013. Science-based framework for environmental benefits assessment. ERDC EL TR-13-4. U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi.
+
+Gregory, R.S. and Keeney, R.L., 2002. Making smarter environmental management decisions. JAWRA Journal of the American Water Resources Association, 38(6), pp.1601-1612.
+
+Miller, S.J., Pruitt, B.A., Theiling, C.H., Fischenich, J.C. and Komlos, S.B., 2012. Reference concepts in ecosystem restoration and environmental benefits analysis (EBA): principles and practices. Army Corps of Engineers Vicksburg Ms Engineer Research and Development Center.
+
+Pruitt, B.A., Miller, S.J., Theiling, C.H. and Fischenich, J.C., 2012. The use of reference ecosystems as a basis for assessing restoration benefits.
+
+Yoe, C.E. and Orth, K.D., 1996. Planning manual. US Army Corps of Engineers, Water Resources Support Center, Institute for Water Resources.

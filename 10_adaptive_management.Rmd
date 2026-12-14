@@ -2,24 +2,33 @@
 
 Kyle McKay and Brett Branco
 
-## KM1.
+## Monitoring should include a diverse array of benefit, co-benefit, cost, and performance metrics spanning disciplinary boundaries.
 
-**Statement of confidence**: TBD.
+**Statement of confidence**: High
 
-**Key uncertainties**: TBD.
+**Key uncertainties**: Governance of monitoring choices and funding of sustainable monitoring plans.
 
-## KM2.
 
-**Statement of confidence**: TBD.
+## Project establishment and transition to operations may require additional time compared with conventional alternatives.
 
-**Key uncertainties**: TBD.
+**Statement of confidence**: Moderate
 
-## KM3.
+**Key uncertainties**: Minimal data on initial performance and adjustment actions. 
 
-**Statement of confidence**: TBD.
 
-**Key uncertainties**: TBD.
+## While the mechanisms of learning-by-doing are available, the governance of adaptive management is challenging because of transitions between organizational elements (e.g., design vs ops); the integration of models, monitoring, and management over long horizons; and learning across multiple projects or institutions.
+
+**Statement of confidence**: Moderate
+
+**Key uncertainties**: Governance models for effective adaptive management.
+
 
 ## References
 
-Insert
+Fischenich JC, Miller SJ, and Loschiavo AJ (2019) A systems approach to ecosystem adaptive management. EL-SR-19-9. U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi.
+
+Irving K., Mathwin R., Kotalik C.J., Webb J.A., Walters D.M., Lovett S., McKay S.K., Torrens C.L., Olson J.R., and El Jack Z.A. 2026. Adaptive modeling to inform environmental management. Environmental Management, 76 (233), https://doi.org/10.1007/s00267-026-02550-w.
+
+Peterson JT, Freeman MC (2016) Integrating modeling, monitoring, and management to reduce critical uncertainties in water resource decision making. J Environ Manag 183:361–370. https://doi.org/10.1016/j.jenvman.2016.03.015.
+
+Wijsman, K., Auyeung, D.S., Brashear, P., Branco, B., Graziano, K., Groffman, P., Cheng, H. and Corbett, D., 2021. Operationalizing resilience: co-creating a framework to monitor hard, natural, and nature-based shoreline features in New York State. Ecology and Society, 26(3).

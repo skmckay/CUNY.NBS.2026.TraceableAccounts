@@ -32,16 +32,12 @@ This report documents the class's finding and is modeled after the format of lar
 
 ## Filling in the gaps {-}
 
-The number of key NBS topics were greater than the number of students in the course. The instructors identified key messages for the four remaining topics listed below. However, the instructors did this based on their professional experiences and judgement rather than a structured literature review. Furthermore, these topics only include the key messages rather than the full traceable account, and they have been flagged as "interim" accordingly.
+The number of key NBS topics were greater than the number of students in the course. The instructors identified key messages for the four remaining topics of: economic analysis, co-benefits analysis, alternatives analysis, and adaptive management However, the instructors did this based on their professional experiences and judgement rather than a structured literature review. Furthermore, these topics only include the key messages rather than the full traceable account, and they have been flagged as "interim" accordingly.
 
-- Economic analysis of NBS: levels of effort, project outcomes  
-- Co-benefits analysis of NBS: levels of effort, project outcomes  
-- Alternatives analysis: structured decision making, management measures, alternative development, decision support, trade-off analysis  
-- Adaptive management: performance monitoring, project establishment, transition to operations
 
 ## What is next? {-}
 
-The course participants have no additional plans to publish or share these outcomes. However, the American Society of Civil Engineers has initiated development of the first [manual of practice for NBS](https://skmckay.github.io/NBS.Manual.Of.Practice/index.html), adn these findings may provide a starting point for the author teams developing the chapters of that document.
+The course participants have no additional plans to publish or share these outcomes. However, the American Society of Civil Engineers has initiated development of the first [engineering manual of practice for NBS](https://skmckay.github.io/NBS.Manual.Of.Practice/index.html), and these findings may provide a starting point for the author teams developing the chapters of that document.
 
 
 

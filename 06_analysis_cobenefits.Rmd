@@ -1,25 +1,34 @@
-# Economic Analysis (interim)
+# Co-benefits Analysis (interim)
 
 Kyle McKay and Brett Branco
 
-## KM1.
+## Many projects are funded through grants, agencies, or philanthropies with a more narrow primary purpose, but secondary goals are important to NBS planning and decision making.
 
-**Statement of confidence**: TBD.
+**Statement of confidence**: Moderate
 
-**Key uncertainties**: TBD.
+**Key uncertainties**: Unclear data on relative importance of goals
 
-## KM2.
 
-**Statement of confidence**: TBD.
+## Stakeholder communication and coalition building often center on building multi-purpose narratives involving a diverse set of co-benefits.
 
-**Key uncertainties**: TBD.
+**Statement of confidence**: Moderate
 
-## KM3.
+**Key uncertainties**: Project communication is often less emphasized than the formal grounds for justification.
 
-**Statement of confidence**: TBD.
 
-**Key uncertainties**: TBD.
+## Although transparency and replicability are crucial in all publicly funded projects, the use of co-benefits in narrative building may not necessitate the same level of analytical rigor as formal benefit-cost analyses.
+
+**Statement of confidence**: Low
+
+**Key uncertainties**: Appropriate rigor for supporting analyses. 
+
 
 ## References
 
-Insert
+González-García, A., Palomo, I., Codemo, A., Rodeghiero, M., Dubo, T., Vallet, A. and Lavorel, S., 2025. Co-benefits of nature-based solutions exceed the costs of implementation. Cell Reports Sustainability, 2(3).
+
+McKay S.K. 2022. Using social equity to inform urban stream management. World Environmental & Water Resources Congress, American Society of Civil Engineers, Atlanta, Georgia. https://doi.org/10.1061/9780784484258.069.
+
+Pathak A., Del Angel D.C., and Hale C. 2026. Co-developing nature-based solutions for coastal resilience: A case study from Refugio County, Texas. Estuaries and Coasts, 49, 31.
+
+Scoggins, M., Booth, D.B., Fletcher, T., Fork, M., Gonzalez, A., Hale, R.L., Hawley, R.J., Roy, A.H., Bilger, E.E., Bond, N. and Burns, M.J., 2022. Community-powered urban stream restoration: A vision for sustainable and resilient urban ecosystems. Freshwater Science, 41(3), pp.404-419.

@@ -2,24 +2,32 @@
 
 Kyle McKay and Brett Branco
 
-## KM1.
+## Economic assumptions about value through time, like life span, discounting, and stochastic performance, affect the relative comparison of alternatives. 
 
-**Statement of confidence**: TBD.
+**Statement of confidence**: High
 
-**Key uncertainties**: TBD.
+**Key uncertainties**: Philosophical choices about discounting. Variability in economic performance over time.
 
-## KM2.
+## The selection of a suite of ecosystem services to monetize, on policy, philosophical, or practical grounds, likely affects the relative understanding of benefits and costs.
 
-**Statement of confidence**: TBD.
+**Statement of confidence**: High
 
-**Key uncertainties**: TBD.
+**Key uncertainties**: How to select services for monetization.
 
-## KM3.
+## Economic rationale using monetary benefit-cost analysis is a common source of project justification given the publicly funded nature of many NBS projects, although cost-effectiveness analysis with monetized cost appears more common in long-term asset management choices.
 
-**Statement of confidence**: TBD.
+**Statement of confidence**: Moderate
 
-**Key uncertainties**: TBD.
+**Key uncertainties**: Justification mechanisms vary widely by funding entity and geopolitical context.
 
 ## References
 
-Insert
+Abera, L.E., Surbeck, C.Q. and McKay, S.K., 2025. Lifecycle cost and benefit analysis for parcel-scale implementation of green stormwater infrastructure. Green Technologies and Sustainability, 3(2), p.100139.
+
+Abera, L. and McKay, S.K., Life-Cycle Cost of Urban Stream Restoration Alternatives. In ASCE Inspire 2023 (pp. 574-582).
+
+Feagin, R.A., Bridges, T.S., Bledsoe, B., Losos, E., Ferreira, S., Corwin, E., Lodder, Q., Beck, M.W., Reguero, B., Sutton-Grier, A. and Figlus, J., 2021. Infrastructure investment must incorporate Nature’s lessons in a rapidly changing world. One Earth, 4(10), pp.1361-1364.
+
+Stanford, G.O., Ferreira, S., Landry, C.E. and Blachly, B., 2025. Economic valuation of ecosystem services and natural infrastructure: A quantitative review of the literature. Ecosystem Services, 75, p.101754.
+
+Natural Assets Initiative. 2024. Natural is infrastructure: How to include natural assets in asset management plans. A guidebook for local governments. Natural Assets Initiative.
