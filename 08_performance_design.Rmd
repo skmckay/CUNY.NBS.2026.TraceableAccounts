@@ -1,9 +1,6 @@
 # Performance-Based Design
 
-Author
-
-
-Intro
+Aaryan Nair
 
 
 ## Transitioning from static "fail-safe" thresholds to dynamic, process-based "safe-to-fail" performance envelopes.
